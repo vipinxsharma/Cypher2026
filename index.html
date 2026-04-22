@@ -1273,8 +1273,34 @@
         </div>
     </footer>
 
-    <!-- ThynkWISE AI Avatar Chatbot Widget -->
+    <!-- ThynkWISE AI Avatar Chatbot Widgets -->
+    
+    <!-- OLD Widget (ThynkBot) - Left Side -->
+    <script src="https://thynkbot.thynkwise.co.in/embed.js" data-bot-id="303473c6-3be5-463f-845f-9c385013092c"></script>
+    
+    <!-- NEW Widget (ViBot) - Right Side -->
     <script src="https://vibot.thynkwise.co.in/embed.js" data-bot-id="778340c8-d4c8-40ba-93c4-d3381dedfc31"></script>
+    
+    <!-- Position the widgets on opposite sides -->
+    <style>
+        /* ThynkBot widget - move to LEFT side */
+        [data-bot-id="303473c6-3be5-463f-845f-9c385013092c"],
+        #thynkbot-widget,
+        .thynkbot-container,
+        iframe[src*="thynkbot"] {
+            left: 20px !important;
+            right: auto !important;
+        }
+        
+        /* ViBot widget - keep on RIGHT side (default) */
+        [data-bot-id="778340c8-d4c8-40ba-93c4-d3381dedfc31"],
+        #vibot-widget,
+        .vibot-container,
+        iframe[src*="vibot"] {
+            right: 20px !important;
+            left: auto !important;
+        }
+    </style>
 
     <!-- JavaScript -->
     <script>
